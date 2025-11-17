@@ -1,0 +1,14 @@
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/bin/Debug/net9.0/Task 6
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/bin/Debug/net9.0/Task 6.deps.json
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/bin/Debug/net9.0/Task 6.runtimeconfig.json
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/bin/Debug/net9.0/Task 6.dll
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/bin/Debug/net9.0/Task 6.pdb
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/obj/Debug/net9.0/Task 6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/obj/Debug/net9.0/Task 6.AssemblyInfoInputs.cache
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/obj/Debug/net9.0/Task 6.AssemblyInfo.cs
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/obj/Debug/net9.0/Task 6.csproj.CoreCompileInputs.cache
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/obj/Debug/net9.0/Task 6.dll
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/obj/Debug/net9.0/refint/Task 6.dll
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/obj/Debug/net9.0/Task 6.pdb
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/obj/Debug/net9.0/Task 6.genruntimeconfig.cache
+/Users/ashreykoirala/College/App Dev/Workshop 2/Workshop 4/Task 6/obj/Debug/net9.0/ref/Task 6.dll
